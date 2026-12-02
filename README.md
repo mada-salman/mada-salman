@@ -98,35 +98,11 @@ Building reliable software systems, data-driven applications, cloud architecture
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/mada-salman">
-  <img src="https://githubcard.com/mada-salman.svg" alt="Mada Salman GitHub Stats Card" width="680" />
-</a>
-
-<br />
-
-<a href="https://github.com/mada-salman">
-  <img src="https://streak-stats.demolab.com/?user=mada-salman&theme=tokyonight&hide_border=true" alt="Mada Salman GitHub Streak Stats" />
-</a>
-
-</div>
 
 ---
 
 ## Competitive Programming
 
-Consistent practice in Data Structures, Algorithms, and SQL across coding platforms, with solutions archived in [Coding-Problems](https://github.com/mada-salman/Coding-Problems).
-
-<div align="center">
-
-<a href="https://leetcode.com/u/m_salman965/">
-  <img src="https://leetcard.jacoblin.cool/m_salman965?theme=dark&font=Inter&ext=heatmap" alt="Mada Salman LeetCode Stats" width="460" />
-</a>
-
-</div>
 
 | Platform | Profile | Verified Highlights |
 | :--- | :--- | :--- |
